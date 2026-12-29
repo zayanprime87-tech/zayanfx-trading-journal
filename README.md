@@ -1,0 +1,1 @@
+# zayanfx-trading-journal
